@@ -1,7 +1,7 @@
 import {test} from '@playwright/test'
 
 
- test.describe("test suite 1", () => {
+ test.describe("test suite 1 ", () => {
 
       test.beforeEach(" go to this website ", async ({page})=> {
 
